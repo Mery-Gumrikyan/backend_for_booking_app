@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "role": "agent",
+    "name": "jiji",
+    "surname": "dayan",
+    "email": "jiji@mail.ru",
+    "password": "$2b$10$3WpJdjf.1rwvVu9niM6mS.FiQX0BElecyNZ6YoFPsGNY3OOTz6HOG"
+  },
+  {
+    "id": 2,
+    "role": "traveler",
+    "name": "lili",
+    "surname": "kyan",
+    "citizenship": "ARM",
+    "chronicDiseases": false,
+    "email": "lili@mail.ru",
+    "password": "$2b$10$9AsF3yrMpq2rL7hz239wF.1l2ZMdhwLh/MiOKP0XJ7DhC2ZuQenZC"
+  },
+  {
+    "id": 3,
+    "role": "traveler",
+    "name": "nana",
+    "surname": "dilyan",
+    "citizenship": "ARM",
+    "chronicDiseases": false,
+    "email": "nana@mail.ru",
+    "password": "$2b$10$skKThNogF9Y5YbkPIAaYmuQiHFjQEp511HWbP.EmOOXnXWlAbv2Au"
+  }
+]
